@@ -1,0 +1,31 @@
+{
+  "name": "Kata node api",
+  "version": "1.0.0",
+  "author": "eXalt IT",
+  "contributors": [
+    "Sofien BILLOT",
+    "Valentin STOCKMAN"
+  ],
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "body-parser": "^1.20.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.1",
+    "express": "^4.18.2",
+    "joi": "^17.6.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.23.0",
+    "swagger-ui-express": "^4.5.0"
+  },
+  "devDependencies": {
+    "jest": "^29.1.2",
+    "nodemon": "^2.0.20",
+    "supertest": "^7.2.2"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  }
+}

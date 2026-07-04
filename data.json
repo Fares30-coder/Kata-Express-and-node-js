@@ -1,0 +1,15 @@
+{
+  "places": [
+    { "name": "Zone A", "address": "1 rue de la Paix", "phone_number": "0101010101", "required_pass_level": 1, "required_age_level": 18 },
+    { "name": "Zone B", "address": "2 rue de la Liberté", "phone_number": "0202020202", "required_pass_level": 3, "required_age_level": 21 },
+    { "name": "Zone C", "address": "3 rue de la République", "phone_number": "0303030303", "required_pass_level": 5, "required_age_level": 25 }
+  ],
+  "passes": [
+    { "level": 4, "placeIndexes": [0, 1] },
+    { "level": 1, "placeIndexes": [0] }
+  ],
+  "users": [
+    { "first_name": "Alice", "last_name": "Dupont", "age": 30, "phone_number": "0601010101", "address": "10 rue des Fleurs", "passIndex": 0 },
+    { "first_name": "Bob", "last_name": "Martin", "age": 20, "phone_number": "0602020202", "address": "20 rue des Arbres", "passIndex": 1 }
+  ]
+}
